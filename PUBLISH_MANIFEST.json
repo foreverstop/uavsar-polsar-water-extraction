@@ -1,0 +1,132 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 196,
+    "sha256": "fc20a3879301ce1093fa0cb9ad8196ceaf98bb24b7736e6ae1fd332a901ac9c4"
+  },
+  {
+    "path": "aklavi_25702_24057_004_240818_L090HH_02_BC.ann",
+    "bytes": 48226,
+    "sha256": "0c5b8f88fc9891c75c36b75fb7f406c9a49c139a8cd298cb292788e63db1209c"
+  },
+  {
+    "path": "aklavi_25702_24057_004_240818_L090HV_02_BC.ann",
+    "bytes": 48226,
+    "sha256": "f76021324e19c0f197652673284ee7df1a24e3ceef8c1e1036e4a87684eb55cf"
+  },
+  {
+    "path": "aklavi_25702_24057_004_240818_L090VH_02_BC.ann",
+    "bytes": 48226,
+    "sha256": "c29719ea7e5093f06be9e9e28fec1d188c51b3d988c4493eda39d918b60f9e76"
+  },
+  {
+    "path": "aklavi_25702_24057_004_240818_L090VV_02_BC.ann",
+    "bytes": 48226,
+    "sha256": "ebf9f42a6a33c9802f86a120c565047f68887070ab08b2180dd86744a282e70d"
+  },
+  {
+    "path": "data/README.md",
+    "bytes": 592,
+    "sha256": "99a25ec02594895bb3e198f6d6714a246bc5a506d9b012751119e542f7a89d4d"
+  },
+  {
+    "path": "experiment_01_otsu_water.py",
+    "bytes": 17498,
+    "sha256": "6b0cd9f94d8b143cb86e323a86ea9722150db6586b1c3ecd75791b07fc4fa450"
+  },
+  {
+    "path": "experiment_02_kmeans_water.py",
+    "bytes": 26221,
+    "sha256": "63c29df4736608561683912ea3b60e7edd729699cf502a27ae3aaa88bb121108"
+  },
+  {
+    "path": "experiment_02b_refine_water.py",
+    "bytes": 12660,
+    "sha256": "b6e624c2b6ecdd9a2d9440b9765648fbe3bc7794705f0c1e3139e8bdcc485910"
+  },
+  {
+    "path": "inspect_uavsar.py",
+    "bytes": 5563,
+    "sha256": "9613bf28b806e952634ab7623cd1684ab215d180df7eecce4a2ea7f997e596cc"
+  },
+  {
+    "path": "process_hh.py",
+    "bytes": 5026,
+    "sha256": "1080270508f0fbe690f860c645db0a58d94e2f22686bf9ff56a0dabd74e4974a"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4672,
+    "sha256": "6e4ec307a8882970d755c40e1cd7e2bea0815d37f7506f312737422561502e64"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 117,
+    "sha256": "eb47d3a71e1989065909b8242f9ebceb00d67657f687e4360b5acd3d17a93cbf"
+  },
+  {
+    "path": "results_all/all_polarizations_4x2_comparison.png",
+    "bytes": 9546856,
+    "sha256": "320badea50a8a6679122c6ed7a5b12751a785d4426d75fe582431a3d015fd598"
+  },
+  {
+    "path": "results_all/display_ranges.txt",
+    "bytes": 453,
+    "sha256": "c6e3ba054460e510f9cd1f4980ea76373107e93076095edc3eb2be134d33e914"
+  },
+  {
+    "path": "results_rgb/ordinary_and_pauli_comparison_landscape.png",
+    "bytes": 9778778,
+    "sha256": "9dd849f263ba952a9703c9a5a85fac663dc2e282f0784417d9b4e9ea1c26c6b9"
+  },
+  {
+    "path": "results_rgb/rgb_display_ranges.txt",
+    "bytes": 490,
+    "sha256": "49dc6673694969f99e1c69ce61d8d31b1488a1e5d1ddf74720490d7728c550dc"
+  },
+  {
+    "path": "SLIM_RELEASE_INFO.txt",
+    "bytes": 91,
+    "sha256": "7cd3a8012a0b4e87a79b8a0db2d77398709270d3f10ecb48b324daf7dd657d1a"
+  },
+  {
+    "path": "water_extraction/experiment_01_otsu/experiment_01_otsu_comparison_landscape.png",
+    "bytes": 3373441,
+    "sha256": "e22f82d5ee3355e1d4431c4e182e17408eae4ac81a3f30ec2222d71ffd6aa610"
+  },
+  {
+    "path": "water_extraction/experiment_01_otsu/experiment_01_results.txt",
+    "bytes": 425,
+    "sha256": "7c097002120ea30b4494cdf69e87547028fba22f545bd25d155601f582e2895a"
+  },
+  {
+    "path": "water_extraction/experiment_02_kmeans/cluster_centers.csv",
+    "bytes": 1260,
+    "sha256": "464f347b9b9b5699fe113aad56737a15620c9e56238469163b5f64472880cf9b"
+  },
+  {
+    "path": "water_extraction/experiment_02_kmeans/experiment_02_kmeans_comparison_landscape.png",
+    "bytes": 5456989,
+    "sha256": "f4440f27b4579ce430fadc5e40baecfedc3c415e40a54cd7de50fd03841db7b9"
+  },
+  {
+    "path": "water_extraction/experiment_02_kmeans/experiment_02_results.txt",
+    "bytes": 419,
+    "sha256": "b97603c06edcf857c91b5cee6d62f5a3adcf7bcb8987b25a710949484f92ec1a"
+  },
+  {
+    "path": "water_extraction/experiment_02_kmeans/refined/experiment_02b_refined_comparison_landscape.png",
+    "bytes": 5397616,
+    "sha256": "3b06f384f3df89e87c32f19e9a4fb7d93d9875b04b2b527ec30fd6c2c9905163"
+  },
+  {
+    "path": "water_extraction/experiment_02_kmeans/refined/experiment_02b_results.txt",
+    "bytes": 508,
+    "sha256": "3f2ecbbdda35cf4c0ccedf0ee9e76ac4ed02baed2eff136e655ebe315e9e4301"
+  },
+  {
+    "path": "黄磊-全极化UAVSAR数据处理与水体提取实验报告.docx",
+    "bytes": 29295334,
+    "sha256": "3e1aa5aba8273b16d3324b5cab28398dbc2ef723a7250ab6edb52febc14bf2c6"
+  }
+]

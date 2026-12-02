@@ -1,0 +1,483 @@
+; Parameter file for UAVSAR stackline aklavi_25702_24057_004_240818_L090HV_02_BC 
+; search for parameters/value rather than placement in file
+;
+; slc = single look complex slant range image
+; slc_mag and slc_phase are derived from the same 8 bytes per pixel of the slc input file, 
+; where the first 4 bytes contain the real part of the complex data and the second 4 bytes contain the imaginary part of the complex data
+;
+; llh = latitude/longitude/dem height of each pixel in the slc
+; LAT/LONG/HGT are packed as 3 floating point values per slc pixel (data order: lat1 lon1 hgt1 lat2 lon2 hgt2 ...)
+;
+; lkv = look vector at the target pointing from the aircraft to the ground, in ENU (east, north, up) components
+; look vector ENU components are packed as 3 floating point values per slc pixel (data order: east1 north1 up1 east2 north2 up2)
+;
+; Peg position is the nadir position of aircraft at the middle of the datatake
+; Projection of image is relative to the flightline (S - along track position, C - cross track position)
+; S0, C0 is offset to upper left coordinate of SLC in meters
+
+
+UAVSAR Annotation Type                                   (&)             = Stack InSAR            ; Choices: PolSAR, Browse InSAR, Refined InSAR, Stack InSAR
+UAVSAR Stack Annotation File Version Number              (-)             = 1.4
+
+; General location of data (non-unique)
+
+Site Description                                         (&)             = Aklavik Highway
+
+; Stack information
+
+Stack Name                                               (&)             = aklavi_25702_02
+Stack Line Number                                        (-)             = 6                      ; Track number in stack
+Number of Segments                                       (-)             = 3
+Flight Line ID                                           (&)             = 25702
+
+; Associated images in the stack           
+
+stackline1                                               (&)             = aklavi_25702_17070_003_170622_L090_02_BC
+stackline2                                               (&)             = aklavi_25702_17096_002_170913_L090_02_BC
+stackline3                                               (&)             = aklavi_25702_18053_009_180829_L090_02_BC
+stackline4                                               (&)             = aklavi_25702_19065_003_190916_L090_02_BC
+stackline5                                               (&)             = aklavi_25702_22037_006_220822_L090_02_BC
+stackline6                                               (&)             = aklavi_25702_24057_004_240818_L090_02_BC
+
+
+; URL of JPL website for precision data
+
+URL                                                      (&)             = http://uavsar.jpl.nasa.gov/cgi-bin/product.pl?jobName=aklavi_25702_02
+
+
+; Comments
+
+Flight Plan Comments                                     (&)             =  N/A 
+Processing Comments                                      (&)             =  N/A 
+
+
+; List of slant range data files
+
+slc_1_1x1                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s1_1x1.slc  ; File Size  5279788800 bytes
+slc_1_1x4                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s1_1x4.slc  ; File Size  1319947200 bytes
+slc_1_2x8                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s1_2x8.slc  ; File Size   329986800 bytes
+llh_1_2x8                                                (&)             = aklavi_25702_02_BC_s1_2x8.llh                          ; File Size   494980200 bytes
+lkv_1_2x8                                                (&)             = aklavi_25702_02_BC_s1_2x8.lkv                          ; File Size   494980200 bytes
+slc_2_1x1                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s2_1x1.slc  ; File Size  5279788800 bytes
+slc_2_1x4                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s2_1x4.slc  ; File Size  1319947200 bytes
+slc_2_2x8                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s2_2x8.slc  ; File Size   329986800 bytes
+llh_2_2x8                                                (&)             = aklavi_25702_02_BC_s2_2x8.llh                          ; File Size   494980200 bytes
+lkv_2_2x8                                                (&)             = aklavi_25702_02_BC_s2_2x8.lkv                          ; File Size   494980200 bytes
+slc_3_1x1                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s3_1x1.slc  ; File Size  5121705600 bytes
+slc_3_1x4                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s3_1x4.slc  ; File Size  1280426400 bytes
+slc_3_2x8                                                (&)             = aklavi_25702_24057_004_240818_L090HV_02_BC_s3_2x8.slc  ; File Size   320126400 bytes
+llh_3_2x8                                                (&)             = aklavi_25702_02_BC_s3_2x8.llh                          ; File Size   480189600 bytes
+lkv_3_2x8                                                (&)             = aklavi_25702_02_BC_s3_2x8.lkv                          ; File Size   480189600 bytes
+dop                                                      (&)             = aklavi_25702_02_BC.dop                                 ; File Size      250646 bytes
+
+
+; Data units
+
+SLC Data Units                                           (&)             = linear amplitude and phase
+LAT Data Units                                           (&)             = decimal degrees        ; latitude is first value in the LLH file
+LON Data Units                                           (&)             = decimal degrees        ; longitude is second value in the LLH file
+HGT Data Units                                           (&)             = meters                 ; height is the third value in the LLH file
+LKV Data Units                                           (&)             = meters
+
+
+; Data format
+
+SLC Bytes Per Pixel                                      (bytes)         = 8
+LLH Bytes Per Pixel                                      (bytes)         = 12
+LKV Bytes Per Pixel                                      (bytes)         = 12
+SLC Pixel Format                                         (&)             = Complex
+LLH Pixel Format                                         (&)             = latitude, longitude, height
+LKV Pixel Format                                         (&)             = east, north, up
+
+; File size parameters
+
+slc_1_1x1 Columns                                        (pixels)        = 9900                   ; samples in SLC 1x1 segment 1
+slc_1_1x1 Rows                                           (pixels)        = 66664                  ; lines in SLC 1x1 segment 1
+slc_1_1x4 Columns                                        (pixels)        = 9900                   ; samples in SLC 1x4 segment 1
+slc_1_1x4 Rows                                           (pixels)        = 16666                  ; lines in SLC 1x4 segment 1
+slc_1_2x8 Columns                                        (pixels)        = 4950                   ; samples in SLC 2x8 segment 1
+slc_1_2x8 Rows                                           (pixels)        = 8333                   ; lines in SLC 2x8 segment 1
+llh_1_2x8 Columns                                        (pixels)        = 4950                   ; samples in LLH segment 1
+llh_1_2x8 Rows                                           (pixels)        = 8333                   ; lines in LLH segment 1
+lkv_1_2x8 Columns                                        (pixels)        = 4950                   ; samples in LKV segment 1
+lkv_1_2x8 Rows                                           (pixels)        = 8333                   ; lines in LKV segment 1
+slc_2_1x1 Columns                                        (pixels)        = 9900                   ; samples in SLC 1x1 segment 2
+slc_2_1x1 Rows                                           (pixels)        = 66664                  ; lines in SLC 1x1 segment 2
+slc_2_1x4 Columns                                        (pixels)        = 9900                   ; samples in SLC 1x4 segment 2
+slc_2_1x4 Rows                                           (pixels)        = 16666                  ; lines in SLC 1x4 segment 2
+slc_2_2x8 Columns                                        (pixels)        = 4950                   ; samples in SLC 2x8 segment 2
+slc_2_2x8 Rows                                           (pixels)        = 8333                   ; lines in SLC 2x8 segment 2
+llh_2_2x8 Columns                                        (pixels)        = 4950                   ; samples in LLH segment 2
+llh_2_2x8 Rows                                           (pixels)        = 8333                   ; lines in LLH segment 2
+lkv_2_2x8 Columns                                        (pixels)        = 4950                   ; samples in LKV segment 2
+lkv_2_2x8 Rows                                           (pixels)        = 8333                   ; lines in LKV segment 2
+slc_3_1x1 Columns                                        (pixels)        = 9900                   ; samples in SLC 1x1 segment 3
+slc_3_1x1 Rows                                           (pixels)        = 64668                  ; lines in SLC 1x1 segment 3
+slc_3_1x4 Columns                                        (pixels)        = 9900                   ; samples in SLC 1x4 segment 3
+slc_3_1x4 Rows                                           (pixels)        = 16167                  ; lines in SLC 1x4 segment 3
+slc_3_2x8 Columns                                        (pixels)        = 4950                   ; samples in SLC 2x8 segment 3
+slc_3_2x8 Rows                                           (pixels)        = 8084                   ; lines in SLC 2x8 segment 3
+llh_3_2x8 Columns                                        (pixels)        = 4950                   ; samples in LLH segment 3
+llh_3_2x8 Rows                                           (pixels)        = 8084                   ; lines in LLH segment 3
+lkv_3_2x8 Columns                                        (pixels)        = 4950                   ; samples in LKV segment 3
+lkv_3_2x8 Rows                                           (pixels)        = 8084                   ; lines in LKV segment 3
+
+
+; Acquisition parameters
+
+Acquisition Mode                                         (&)             = PolSAR
+Pulse Length                                             (microsec)      = 40.0
+Steering Angle                                           (deg)           = 90                     ; 90 deg is boresight
+Bandwidth                                                (MHz)           = 80.0
+Start Time of Acquisition                                (&)             = 18-Aug-2024 20:08:53 UTC ; note this flight line's synthetic aperture spans 23 seconds since it was flown at an average speed of 217 m/s
+Stop Time of Acquisition                                 (&)             = 18-Aug-2024 20:18:39 UTC ; note this flight line's synthetic aperture spans 23 seconds since it was flown at an average speed of 217 m/s
+Look Direction                                           (&)             = Left
+Ping-Pong or Single Antenna Transmit                     (&)             = Ping-Pong
+Average Along Track Velocity                             (m/s)           = 217.046259
+Minimum Look Angle                                       (deg)           = 21.83557854
+Maximum Look Angle                                       (deg)           = 65.35458977
+Antenna Length                                           (m)             = 1.5
+Hardware Version Number                                  (&)             = N/A   
+
+
+; Common image and track information 
+
+Peg Latitude                                             (deg)           = 68.337727385
+Peg Longitude                                            (deg)           = -134.5883518
+Peg Heading                                              (deg)           = -102.97079396
+Center Wavelength                                        (cm)            = 23.8403545
+Ellipsoid Semi-major Axis                                (m)             = 6378137.0
+Ellipsoid Eccentricity Squared                           (-)             = 0.00669438
+Image Starting Slant Range                               (km)            = 13.4474643             ; for SLC 1x1 data
+Nominal Azimuth Reference Length                         (-)             = 8192
+Global Average Yaw                                       (deg)           = 1.1779035
+Global Average Pitch                                     (deg)           = 1.5836865
+Global Average Roll                                      (deg)           = 0.0
+Global Average ESA                                       (deg)           = -1.91576919
+Global Average Altitude                                  (m)             = 12495.1613
+Global Average Terrain Height                            (m)             = 84.5750843
+Global Average Squint Angle                              (deg)           = 89.9630661
+Average Pulse Repetition Interval                        (ms)            = 2.3852281
+Average Terrain Height                                   (m)             = 84.469706
+Standard Deviation of Terrain Height                     (m)             = 159.661884
+Average Altitude                                         (m)             = 12495.1613
+
+
+; Image and track information by multilook vector
+            
+Number of Range Looks in 1x1 SLC                         (-)             = 1
+Number of Azimuth Looks in 1x1 SLC                       (-)             = 1
+Number of Range Looks in 1x4 SLC                         (-)             = 1
+Number of Azimuth Looks in 1x4 SLC                       (-)             = 4
+Number of Range Looks in 2x8 SLC                         (-)             = 2
+Number of Azimuth Looks in 2x8 SLC                       (-)             = 8
+1x1 SLC Range Pixel Spacing                              (m)             = 1.66551366
+1x1 SLC Azimuth Pixel Spacing                            (m)             = 0.6
+1x4 SLC Range Pixel Spacing                              (m)             = 1.66551366
+1x4 SLC Azimuth Pixel Spacing                            (m)             = 2.4
+2x8 SLC Range Pixel Spacing                              (m)             = 3.33102732
+2x8 SLC Azimuth Pixel Spacing                            (m)             = 4.8
+2x8 LLH Range Pixel Spacing                              (m)             = 3.33102732
+2x8 LLH Azimuth Pixel Spacing                            (m)             = 4.8
+2x8 LKV Range Pixel Spacing                              (m)             = 3.33102732
+2x8 LKV Azimuth Pixel Spacing                            (m)             = 4.8
+Segment 1 Data Starting Azimuth                          (m)             = -63033.0026
+Segment 2 Data Starting Azimuth                          (m)             = -23034.6026
+Segment 3 Data Starting Azimuth                          (m)             = 16963.7974
+Segment 1 Data Approximate Corner 1                      (&)             = 68.414024353, -133.065414429       ; latitude, longitude in decimal degrees
+Segment 1 Data Approximate Corner 2                      (&)             = 68.218650818, -132.955505371       ; latitude, longitude in decimal degrees
+Segment 1 Data Approximate Corner 3                      (&)             = 68.339775085, -134.016479492       ; latitude, longitude in decimal degrees
+Segment 1 Data Approximate Corner 4                      (&)             = 68.145408630, -133.899063110       ; latitude, longitude in decimal degrees
+Segment 2 Data Approximate Corner 1                      (&)             = 68.339775085, -134.016601562       ; latitude, longitude in decimal degrees
+Segment 2 Data Approximate Corner 2                      (&)             = 68.145408630, -133.899169922       ; latitude, longitude in decimal degrees
+Segment 2 Data Approximate Corner 3                      (&)             = 68.259780884, -134.961044312       ; latitude, longitude in decimal degrees
+Segment 2 Data Approximate Corner 4                      (&)             = 68.066184998, -134.836105347       ; latitude, longitude in decimal degrees
+Segment 3 Data Approximate Corner 1                      (&)             = 68.259773254, -134.961151123       ; latitude, longitude in decimal degrees
+Segment 3 Data Approximate Corner 2                      (&)             = 68.066169739, -134.836227417       ; latitude, longitude in decimal degrees
+Segment 3 Data Approximate Corner 3                      (&)             = 68.166816711, -135.863891602       ; latitude, longitude in decimal degrees
+Segment 3 Data Approximate Corner 4                      (&)             = 67.981460571, -135.736968994       ; latitude, longitude in decimal degrees
+
+
+; Processing parameters
+
+Processing Mode                                          (&)             = RPI
+Polarization                                             (&)             = HV
+Precision DGPS Solution                                  (&)             = Post-Processed         ; Real-Time or Post-Processed
+RFI Removed                                              (&)             = Yes
+Adaptive RFI Removal Applied                             (&)             = No
+Mocomp I Applied                                         (&)             = Yes
+Mocomp II Applied                                        (&)             = Yes
+Topo Mocomp Applied                                      (&)             = Yes
+DEM Used in Topo Mocomp                                  (&)             = Copernicus WorldDEM-30 (GLO-30)
+DEM Datum                                                (&)             = WGS-84
+DEM Source                                               (&)             = http://uavsar.jpl.nasa.gov/doc/dem.htm
+DEM Interpolation Method                                 (&)             = Bilinear
+DEM Original Pixel Spacing                               (arcsec)        = 1
+DEM Citation Count                                       (-)             = 4
+DEM Citation 1                                 (&)             = Produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA
+DEM Citation 2                                 (&)             = The organizations in charge of the Copernicus program by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+DEM Citation 3                                 (&)             = The license for the use of the Copernicus WorldDEM-30 is available at https://spacedata.copernicus.eu/documents/20126/0/CSCDA_ESA_Mission-specific+Annex+%281%29.pdf/83b44c0a-244a-7ba3-b00c-b578a34e88a7?t=1604070311399
+DEM Citation 4                                 (&)             = If you communicate to the general public or redistribute the height layer included with this product, please consult the license for the applicable citations.
+Reskew Doppler                                           (&)             = Global Doppler
+Correlation Threshold                                    (&)             = N/A
+Residual Baseline Estimation Method                      (&)             = Phase v3               ; Ampcor, Ampcor v1, Phase, Phase v2, Phase v3
+Stack Coregistration Reference                           (&)             = Sequential             ; Sequential or TrackN
+Number of Baseline Iterations                            (-)             = 1
+Length of Processed Data                                 (km)            = 118.797
+Date of Processing                                       (&)             = 19-Dec-2024
+Processor Version Number                                 (&)             = 53439f620e7cacd11e385c2d0d24724f7d1c1662
+Post Processor Version Number                            (&)             = 53439f620e7cacd11e385c2d0d24724f7d1c1662
+
+
+; Radiometric calibration parameters
+
+Antenna Pattern Radiometric Correction Applied           (&)             = Yes
+Range Dependent Radiometric Correction Applied           (&)             = Yes
+Flat Earth Area Correction Factor in Slant Plane Applied (&)             = Yes
+DEM Slope Calibration Applied                            (&)             = No
+Cross Talk Removed                                       (&)             = No
+Apply Receive Cal Pulse Phase                            (&)             = Yes
+Apply Transmit Cal Pulse Phase                           (&)             = Yes
+Sigma Nought Bias LRTI80                                 (-)             = 0.05809435
+Noise Calibration Constant LRTI80                        (-)             = 0.0
+ISLR Noise Calibration Term LRTI80                       (-)             = 0.0
+Polarimetrically Calibrated                              (&)             = Yes
+
+; Display parameters (mdx header)
+;
+; To display SLC segment 1, 1x1 looks amplitude and phase in mdx:
+; mdx -h aklavi_25702_24057_004_240818_L090HV_02_BC.ann -set slc_1_1x1_mag aklavi_25702_24057_004_240818_L090HV_02_BC_s1_1x1.slc -PER -percent 95 -exp .5 -set slc_1_1x1_phase aklavi_25702_24057_004_240818_L090HV_02_BC_s1_1x1.slc
+;
+; To display LLH segment 1 latitude, longitude, height in mdx:
+; mdx -h aklavi_25702_24057_004_240818_L090HV_02_BC.ann -set llh_1_2x8 aklavi_25702_02_BC_s1_2x8.llh -chdr 0 -ctlr 8 aklavi_25702_02_BC_s1_2x8.llh -chdr 4 -ctlr 4 aklavi_25702_02_BC_s1_2x8.llh -chdr 8 -wrap 300
+; 
+; To display LKV segment 1 look vector:
+; mdx -h aklavi_25702_24057_004_240818_L090HV_02_BC.ann -set llh_1_2x8 aklavi_25702_02_BC_s1_2x8.lkv -chdr 0 -ctlr 8 aklavi_25702_02_BC_s1_2x8.lkv -chdr 4 -ctlr 4 aklavi_25702_02_BC_s1_2x8.lkv -chdr 8 
+
+set_name                                                 (&)             =                        ; layers described
+slc_1_1x1_mag.set_rows                                   (pixels)        = 66664                  ; SLC lines
+slc_1_1x1_mag.set_cols                                   (pixels)        = 9900                   ; SLC samples
+slc_1_1x1_mag.row_addr                                   (m)             = -63033.0026            ; SLC starting azimuth
+slc_1_1x1_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_1_1x1_mag.row_mult                                   (m/pixel)       = 0.6                    ; SLC azimuth spacing
+slc_1_1x1_mag.col_mult                                   (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_1_1x1_phase.set_rows                                 (pixels)        = 66664                  ; SLC lines
+slc_1_1x1_phase.set_cols                                 (pixels)        = 9900                   ; SLC samples
+slc_1_1x1_phase.row_addr                                 (m)             = -63033.0026            ; SLC starting azimuth
+slc_1_1x1_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_1_1x1_phase.row_mult                                 (m/pixel)       = 0.6                    ; SLC azimuth spacing
+slc_1_1x1_phase.col_mult                                 (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_1_1x4_mag.set_rows                                   (pixels)        = 16666                  ; SLC lines
+slc_1_1x4_mag.set_cols                                   (pixels)        = 9900                   ; SLC samples
+slc_1_1x4_mag.row_addr                                   (m)             = -63033.0026            ; SLC starting azimuth
+slc_1_1x4_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_1_1x4_mag.row_mult                                   (m/pixel)       = 2.4                    ; SLC azimuth spacing
+slc_1_1x4_mag.col_mult                                   (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_1_1x4_phase.set_rows                                 (pixels)        = 16666                  ; SLC lines
+slc_1_1x4_phase.set_cols                                 (pixels)        = 9900                   ; SLC samples
+slc_1_1x4_phase.row_addr                                 (m)             = -63033.0026            ; SLC starting azimuth
+slc_1_1x4_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_1_1x4_phase.row_mult                                 (m/pixel)       = 2.4                    ; SLC azimuth spacing
+slc_1_1x4_phase.col_mult                                 (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_1_2x8_mag.set_rows                                   (pixels)        = 8333                   ; SLC lines
+slc_1_2x8_mag.set_cols                                   (pixels)        = 4950                   ; SLC samples
+slc_1_2x8_mag.row_addr                                   (m)             = -63033.0026            ; SLC starting azimuth
+slc_1_2x8_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_1_2x8_mag.row_mult                                   (m/pixel)       = 4.8                    ; SLC azimuth spacing
+slc_1_2x8_mag.col_mult                                   (m/pixel)       = 3.33102732             ; SLC slant range spacing
+slc_1_2x8_phase.set_rows                                 (pixels)        = 8333                   ; SLC lines
+slc_1_2x8_phase.set_cols                                 (pixels)        = 4950                   ; SLC samples
+slc_1_2x8_phase.row_addr                                 (m)             = -63033.0026            ; SLC starting azimuth
+slc_1_2x8_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_1_2x8_phase.row_mult                                 (m/pixel)       = 4.8                    ; SLC azimuth spacing
+slc_1_2x8_phase.col_mult                                 (m/pixel)       = 3.33102732             ; SLC slant range spacing
+llh_1_2x8.set_rows                                       (pixels)        = 8333                   ; LLH lines
+llh_1_2x8.set_cols                                       (pixels)        = 4950                   ; LLH samples
+llh_1_2x8.row_addr                                       (deg)           = 68.414024              ; latitude at center of first pixel in 2x8 image
+llh_1_2x8.col_addr                                       (deg)           = -133.06541             ; longitude at center of first pixel in 2x8 image
+lkv_1_2x8.set_rows                                       (pixels)        = 8333                   ; LKV lines
+lkv_1_2x8.set_cols                                       (pixels)        = 4950                   ; LKV samples
+slc_2_1x1_mag.set_rows                                   (pixels)        = 66664                  ; SLC lines
+slc_2_1x1_mag.set_cols                                   (pixels)        = 9900                   ; SLC samples
+slc_2_1x1_mag.row_addr                                   (m)             = -23034.6026            ; SLC starting azimuth
+slc_2_1x1_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_2_1x1_mag.row_mult                                   (m/pixel)       = 0.6                    ; SLC azimuth spacing
+slc_2_1x1_mag.col_mult                                   (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_2_1x1_phase.set_rows                                 (pixels)        = 66664                  ; SLC lines
+slc_2_1x1_phase.set_cols                                 (pixels)        = 9900                   ; SLC samples
+slc_2_1x1_phase.row_addr                                 (m)             = -23034.6026            ; SLC starting azimuth
+slc_2_1x1_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_2_1x1_phase.row_mult                                 (m/pixel)       = 0.6                    ; SLC azimuth spacing
+slc_2_1x1_phase.col_mult                                 (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_2_1x4_mag.set_rows                                   (pixels)        = 16666                  ; SLC lines
+slc_2_1x4_mag.set_cols                                   (pixels)        = 9900                   ; SLC samples
+slc_2_1x4_mag.row_addr                                   (m)             = -23034.6026            ; SLC starting azimuth
+slc_2_1x4_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_2_1x4_mag.row_mult                                   (m/pixel)       = 2.4                    ; SLC azimuth spacing
+slc_2_1x4_mag.col_mult                                   (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_2_1x4_phase.set_rows                                 (pixels)        = 16666                  ; SLC lines
+slc_2_1x4_phase.set_cols                                 (pixels)        = 9900                   ; SLC samples
+slc_2_1x4_phase.row_addr                                 (m)             = -23034.6026            ; SLC starting azimuth
+slc_2_1x4_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_2_1x4_phase.row_mult                                 (m/pixel)       = 2.4                    ; SLC azimuth spacing
+slc_2_1x4_phase.col_mult                                 (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_2_2x8_mag.set_rows                                   (pixels)        = 8333                   ; SLC lines
+slc_2_2x8_mag.set_cols                                   (pixels)        = 4950                   ; SLC samples
+slc_2_2x8_mag.row_addr                                   (m)             = -23034.6026            ; SLC starting azimuth
+slc_2_2x8_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_2_2x8_mag.row_mult                                   (m/pixel)       = 4.8                    ; SLC azimuth spacing
+slc_2_2x8_mag.col_mult                                   (m/pixel)       = 3.33102732             ; SLC slant range spacing
+slc_2_2x8_phase.set_rows                                 (pixels)        = 8333                   ; SLC lines
+slc_2_2x8_phase.set_cols                                 (pixels)        = 4950                   ; SLC samples
+slc_2_2x8_phase.row_addr                                 (m)             = -23034.6026            ; SLC starting azimuth
+slc_2_2x8_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_2_2x8_phase.row_mult                                 (m/pixel)       = 4.8                    ; SLC azimuth spacing
+slc_2_2x8_phase.col_mult                                 (m/pixel)       = 3.33102732             ; SLC slant range spacing
+llh_2_2x8.set_rows                                       (pixels)        = 8333                   ; LLH lines
+llh_2_2x8.set_cols                                       (pixels)        = 4950                   ; LLH samples
+llh_2_2x8.row_addr                                       (deg)           = 68.339775              ; latitude at center of first pixel in 2x8 image
+llh_2_2x8.col_addr                                       (deg)           = -134.0166              ; longitude at center of first pixel in 2x8 image
+lkv_2_2x8.set_rows                                       (pixels)        = 8333                   ; LKV lines
+lkv_2_2x8.set_cols                                       (pixels)        = 4950                   ; LKV samples
+slc_3_1x1_mag.set_rows                                   (pixels)        = 64668                  ; SLC lines
+slc_3_1x1_mag.set_cols                                   (pixels)        = 9900                   ; SLC samples
+slc_3_1x1_mag.row_addr                                   (m)             = 16963.7974             ; SLC starting azimuth
+slc_3_1x1_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_3_1x1_mag.row_mult                                   (m/pixel)       = 0.6                    ; SLC azimuth spacing
+slc_3_1x1_mag.col_mult                                   (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_3_1x1_phase.set_rows                                 (pixels)        = 64668                  ; SLC lines
+slc_3_1x1_phase.set_cols                                 (pixels)        = 9900                   ; SLC samples
+slc_3_1x1_phase.row_addr                                 (m)             = 16963.7974             ; SLC starting azimuth
+slc_3_1x1_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_3_1x1_phase.row_mult                                 (m/pixel)       = 0.6                    ; SLC azimuth spacing
+slc_3_1x1_phase.col_mult                                 (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_3_1x4_mag.set_rows                                   (pixels)        = 16167                  ; SLC lines
+slc_3_1x4_mag.set_cols                                   (pixels)        = 9900                   ; SLC samples
+slc_3_1x4_mag.row_addr                                   (m)             = 16963.7974             ; SLC starting azimuth
+slc_3_1x4_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_3_1x4_mag.row_mult                                   (m/pixel)       = 2.4                    ; SLC azimuth spacing
+slc_3_1x4_mag.col_mult                                   (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_3_1x4_phase.set_rows                                 (pixels)        = 16167                  ; SLC lines
+slc_3_1x4_phase.set_cols                                 (pixels)        = 9900                   ; SLC samples
+slc_3_1x4_phase.row_addr                                 (m)             = 16963.7974             ; SLC starting azimuth
+slc_3_1x4_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_3_1x4_phase.row_mult                                 (m/pixel)       = 2.4                    ; SLC azimuth spacing
+slc_3_1x4_phase.col_mult                                 (m/pixel)       = 1.66551366             ; SLC slant range spacing
+slc_3_2x8_mag.set_rows                                   (pixels)        = 8084                   ; SLC lines
+slc_3_2x8_mag.set_cols                                   (pixels)        = 4950                   ; SLC samples
+slc_3_2x8_mag.row_addr                                   (m)             = 16963.7974             ; SLC starting azimuth
+slc_3_2x8_mag.col_addr                                   (m)             = 13.4474643             ; SLC starting range
+slc_3_2x8_mag.row_mult                                   (m/pixel)       = 4.8                    ; SLC azimuth spacing
+slc_3_2x8_mag.col_mult                                   (m/pixel)       = 3.33102732             ; SLC slant range spacing
+slc_3_2x8_phase.set_rows                                 (pixels)        = 8084                   ; SLC lines
+slc_3_2x8_phase.set_cols                                 (pixels)        = 4950                   ; SLC samples
+slc_3_2x8_phase.row_addr                                 (m)             = 16963.7974             ; SLC starting azimuth
+slc_3_2x8_phase.col_addr                                 (m)             = 13.4474643             ; SLC starting range
+slc_3_2x8_phase.row_mult                                 (m/pixel)       = 4.8                    ; SLC azimuth spacing
+slc_3_2x8_phase.col_mult                                 (m/pixel)       = 3.33102732             ; SLC slant range spacing
+llh_3_2x8.set_rows                                       (pixels)        = 8084                   ; LLH lines
+llh_3_2x8.set_cols                                       (pixels)        = 4950                   ; LLH samples
+llh_3_2x8.row_addr                                       (deg)           = 68.25977               ; latitude at center of first pixel in 2x8 image
+llh_3_2x8.col_addr                                       (deg)           = -134.96115             ; longitude at center of first pixel in 2x8 image
+lkv_3_2x8.set_rows                                       (pixels)        = 8084                   ; LKV lines
+lkv_3_2x8.set_cols                                       (pixels)        = 4950                   ; LKV samples
+
+set_hddr                                                 (bytes)         = 0                      ; header bytes in data
+set_tail                                                 (bytes)         = 0                      ; tail bytes in data
+llh_1_2x8.set_hdr                                        (bytes)         = 8                      ; header bytes in LLH data to index HGT
+llh_2_2x8.set_hdr                                        (bytes)         = 8                      ; header bytes in LLH data to index HGT
+llh_3_2x8.set_hdr                                        (bytes)         = 8                      ; header bytes in LLH data to index HGT
+
+set_proj                                                 (&)             = SCX                    ; SLC projection format
+llh_1_2x8.set_proj                                       (&)             = EQA                    ; LLH projection format
+llh_2_2x8.set_proj                                       (&)             = EQA                    ; LLH projection format
+llh_3_2x8.set_proj                                       (&)             = EQA                    ; LLH projection format
+lkv_1_2x8.set_proj                                       (&)             = SCX                    ; LKV projection format
+lkv_2_2x8.set_proj                                       (&)             = SCX                    ; LKV projection format
+lkv_3_2x8.set_proj                                       (&)             = SCX                    ; LKV projection format
+
+val_size                                                 (bytes)         = 8                      ; SLC bytes per pixel
+llh_1_2x8.val_size                                       (bytes)         = 12                     ; LLH bytes per pixel
+llh_2_2x8.val_size                                       (bytes)         = 12                     ; LLH bytes per pixel
+llh_3_2x8.val_size                                       (bytes)         = 12                     ; LLH bytes per pixel
+lkv_1_2x8.val_size                                       (bytes)         = 12                     ; LKV bytes per pixel
+lkv_2_2x8.val_size                                       (bytes)         = 12                     ; LKV bytes per pixel
+lkv_3_2x8.val_size                                       (bytes)         = 12                     ; LKV bytes per pixel
+slc_1_1x1_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_1_1x4_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_1_2x8_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_2_1x1_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_2_1x4_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_2_2x8_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_3_1x1_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_3_1x4_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_3_2x8_mag.val_frmt                                   (&)             = COMPLEX_MAGNITUDE      ; SLC data type
+slc_1_1x1_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_1_1x4_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_1_2x8_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_2_1x1_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_2_1x4_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_2_2x8_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_3_1x1_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_3_1x4_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+slc_3_2x8_phase.val_frmt                                 (&)             = COMPLEX_PHASE          ; SLC data type
+llh_1_2x8.val_frmt                                       (&)             = REAL*4                 ; LLH data type
+llh_2_2x8.val_frmt                                       (&)             = REAL*4                 ; LLH data type
+llh_3_2x8.val_frmt                                       (&)             = REAL*4                 ; LLH data type
+lkv_1_2x8.val_frmt                                       (&)             = REAL*4                 ; LKV data type
+lkv_2_2x8.val_frmt                                       (&)             = REAL*4                 ; LKV data type
+lkv_3_2x8.val_frmt                                       (&)             = REAL*4                 ; LKV data type
+
+val_endi                                                 (&)             = LITTLE ENDIAN
+val_mult                                                 (-)             = 1.0                    ; scale for data
+val_addr                                                 (-)             = 0.0                    ; shift for data
+val_minv                                                 (dB)            = -1000000.0             ; minimum value default for display
+val_maxv                                                 (dB)            = 10000000.0             ; maximum value default for display
+slc_1_1x1_phase.val_mult                                 (1.0)           = 1.0
+slc_1_1x4_phase.val_mult                                 (1.0)           = 1.0
+slc_1_2x8_phase.val_mult                                 (1.0)           = 1.0
+slc_2_1x1_phase.val_mult                                 (1.0)           = 1.0
+slc_2_1x4_phase.val_mult                                 (1.0)           = 1.0
+slc_2_2x8_phase.val_mult                                 (1.0)           = 1.0
+slc_3_1x1_phase.val_mult                                 (1.0)           = 1.0
+slc_3_1x4_phase.val_mult                                 (1.0)           = 1.0
+slc_3_2x8_phase.val_mult                                 (1.0)           = 1.0
+slc_1_1x1_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_1_1x4_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_1_2x8_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_2_1x1_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_2_1x4_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_2_2x8_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_3_1x1_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_3_1x4_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_3_2x8_phase.val_minv                                 (rad)           = -3.14                  ; SLC phase minimum value default for display
+slc_1_1x1_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_1_1x4_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_1_2x8_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_2_1x1_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_2_1x4_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_2_2x8_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_3_1x1_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_3_1x4_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+slc_3_2x8_phase.val_maxv                                 (rad)           = 3.14                   ; SLC phase maximum value default for display
+
+dsp_cmap                                                 (&)             = grey                   ; grey color table for SLC magnitude
+slc_1_1x1_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_1_1x4_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_1_2x8_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_2_1x1_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_2_1x4_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_2_2x8_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_3_1x1_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_3_1x4_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+slc_3_2x8_phase.dsp_cmap                                 (&)             = cmy                    ; color table for SLC phase
+llh_1_2x8.dsp_cmap                                       (&)             = cmy                    ; color table
+llh_2_2x8.dsp_cmap                                       (&)             = cmy                    ; color table
+llh_3_2x8.dsp_cmap                                       (&)             = cmy                    ; color table
+lkv_1_2x8.dsp_cmap                                       (&)             = cmy                    ; color table
+lkv_2_2x8.dsp_cmap                                       (&)             = cmy                    ; color table
+lkv_3_2x8.dsp_cmap                                       (&)             = cmy                    ; color table
+
+set_plat                                                 (deg)           = 68.337727385           ; Peg Latitude
+set_plon                                                 (deg)           = -134.5883518           ; Peg Longitude
+set_phdg                                                 (deg)           = -102.97079396          ; Peg Heading

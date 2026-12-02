@@ -1,0 +1,6 @@
+# 仅由 import 静态推断；未经安装和完整运行验证。
+Pillow
+matplotlib
+numpy
+scikit-learn
+scipy

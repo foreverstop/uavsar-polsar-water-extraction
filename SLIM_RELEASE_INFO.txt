@@ -1,0 +1,2 @@
+UAVSAR_SLIM_RELEASE_V1
+https://github.com/foreverstop/uavsar-polsar-water-extraction.git
