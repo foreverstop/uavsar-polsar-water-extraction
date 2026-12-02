@@ -51,7 +51,7 @@ python experiment_02b_refine_water.py
 
 ## 4. 报告与结果
 
-- [黄磊-全极化UAVSAR数据处理与水体提取实验报告.docx](%E9%BB%84%E7%A3%8A-%E5%85%A8%E6%9E%81%E5%8C%96UAVSAR%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E6%B0%B4%E4%BD%93%E6%8F%90%E5%8F%96%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A.docx)
+- [全极化UAVSAR数据处理与水体提取实验报告.docx](%E9%BB%84%E7%A3%8A-%E5%85%A8%E6%9E%81%E5%8C%96UAVSAR%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E4%B8%8E%E6%B0%B4%E4%BD%93%E6%8F%90%E5%8F%96%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A.docx)
 
 ![all_polarizations_4x2_comparison](results_all/all_polarizations_4x2_comparison.png)
 
